@@ -1,0 +1,14 @@
+target/
+.mvn/
+.metadata/
+*.jar
+*.war
+*.log
+.git/
+.gitignore
+README.md
+.DS_Store
+.env
+.env.local
+mvnw
+mvnw.cmd
